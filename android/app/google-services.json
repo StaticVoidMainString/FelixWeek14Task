@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "494738523922",
+    "project_id": "felixweek14task",
+    "storage_bucket": "felixweek14task.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:494738523922:android:f8f20096cd22fc19bf15cb",
+        "android_client_info": {
+          "package_name": "com.example.felixweek14task"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFhChT8NGyVgkh_-tn9Nao2E2v-x0Y2OY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
